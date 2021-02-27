@@ -1,7 +1,7 @@
 Enchantments have two important parts, the `id` tag, and the `level` tag.  
 The `level` tag is a number between 0-3.  
 * 0 = unselected
-* 1-3 = selected, note you can't have multiple enchantments of the same "slot" selected, more on enchantment slots in the equipment editing section.
+* 1-3 = selected, note that you can't have multiple enchantments of the same "slot" selected, more on enchantment slots in the equipment editing section.
   
 Enchantment IDs are trickier than gear IDs since the wiki doesn't give them to you.  
   
