@@ -3,4 +3,4 @@
 
 * Resources  
 -[Gear IDs](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Gear-IDs)  
--[Enchantment IDs]()  
+-[Enchantment IDs](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Enchantment-IDs)  
