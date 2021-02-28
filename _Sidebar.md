@@ -1,5 +1,6 @@
 * Preparing the save and troubleshooting  
 -[Decrypting](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Decrypting-the-save.)  
+-[Savefile Layout](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Decrypting-the-save.)    
   
 * Tutorials  
 -[Editing Gear](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Editing-Gear)  
