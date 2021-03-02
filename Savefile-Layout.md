@@ -18,8 +18,8 @@ Possible values (incomplete, please help out if you can):
   
 `cosmetics` [{}]: An array of objects {id (str), type (str)} that tell what cosmetics the player has on.   
 Possible ID and Types (incomplete):
-{ArcticFox, Pet},
-{SinisterCape, Cape}  
+* {ArcticFox, Pet},
+* {SinisterCape, Cape}  
 
 `cosmeticsEverEquipped` [str]: An array of strings that tell what cosmetics the player has equipped at least once (just uses the ID, not the type).  
   
@@ -32,7 +32,9 @@ Possible ID and Types (incomplete):
 `difficulties` {key}: There are 3 keys for this object: `announced`, `selected`, and `unlocked`. The announced is referring to the in-game pop-up when you unlock a new difficulty.  
   
 `endGameContentProgress` {key}: I'm unsure about this one, but the one key `announcedUnlockedContent` takes a [str].  
-Possible values (incomplete?): `EndlessStruggle`, `HyperMission`.  
+Possible values (incomplete?): 
+* `EndlessStruggle`, 
+* `HyperMission`  
   
 `finishedObjectiveTags` [key]: Not sure on this one either, might have been for some scrapped achievements? There are two keys, `Objective_RescuedVillager` and `cannot-attach-projectiles`. Both of these take an int for values.  
   
