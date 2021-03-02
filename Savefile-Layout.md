@@ -38,3 +38,9 @@ Possible values (incomplete?):
   
 `finishedObjectiveTags` [key]: Not sure on this one either, might have been for some scrapped achievements? There are two keys, `Objective_RescuedVillager` and `cannot-attach-projectiles`. Both of these take an int for values.  
   
+`items` [{}]: An array of objects, this is the player's inventory. The first three are your equipped gear and the next 3 are your artifacts. The format of items is detailed in another article.  
+  
+`itemsFound` [str]: Pretty self-explanatory. An array of item names that tell what items the player has picked up at least once.  
+  
+`lobbychest_progress` {key (9)}: Each key denotes a lobby chest, each key also takes an object as its value. The objects' only key is `unlockedTimes` which takes an int for a value.  
+  
