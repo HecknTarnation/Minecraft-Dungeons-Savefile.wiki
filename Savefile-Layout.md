@@ -29,9 +29,9 @@ Possible ID and Types (incomplete):
   
 `customized` bool: Unsure about this one.  
   
-`difficulties` {key}: There are 3 keys for this object: `announced`, `selected`, and `unlocked`. The announced is referring to the in-game pop-up when you unlock a new difficulty.  
+`difficulties` {key (3)}: There are 3 keys for this object: `announced`, `selected`, and `unlocked`. The announced is referring to the in-game pop-up when you unlock a new difficulty.  
   
-`endGameContentProgress` {key}: I'm unsure about this one, but the one key `announcedUnlockedContent` takes a [str].  
+`endGameContentProgress` {key (1)}: I'm unsure about this one, but the one key `announcedUnlockedContent` takes a [str].  
 Possible values (incomplete?): 
 * `EndlessStruggle`, 
 * `HyperMission`  
