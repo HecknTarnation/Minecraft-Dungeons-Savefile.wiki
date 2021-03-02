@@ -4,7 +4,7 @@ The savefile starts with an `{` and ends with an `}`.
   
 Format : `tag` (parameters: [] array, {} object, `int` integer, `str` string, `bool` boolean, `key` JSON key)  
   
-`bonus_prerequisites` [{}]: An array of strings that tell which hidden missions are unlocked.  
+`bonus_prerequisites` [str]: An array of strings that tell which hidden missions are unlocked.  
 Possible values (incomplete, please help out if you can):  
 * "creepycrypt",  
 * "soggycave",  
