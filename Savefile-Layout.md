@@ -25,7 +25,7 @@ Possible ID and Types (incomplete):
   
 `creationDate` str: Presumably the date the file was created. Must have been added after release, since mine is blank.  
   
-`currency` [{}]: An array of all the currencies, currently 2. {count (int), type (str)}. Currently, the only types are `Emerald` and `Gold`.  
+`currency` [{}]: An array of all the currencies, currently 3. {count (int), type (str)}. Currently, the only types are `Emerald`, `Gold`, and `EyeOfEnder`.  
   
 `customized` bool: Unsure about this one.  
   
@@ -34,13 +34,18 @@ Possible ID and Types (incomplete):
 `endGameContentProgress` {key (1)}: I'm unsure about this one, but the one key `announcedUnlockedContent` takes a [str].  
 Possible values (incomplete?): 
 * `EndlessStruggle`, 
-* `HyperMission`  
+* `HyperMission`,  
+* `EmergentDifficulty`  
   
-`finishedObjectiveTags` [key]: Not sure on this one either, might have been for some scrapped achievements? There are two keys, `Objective_RescuedVillager` and `cannot-attach-projectiles`. Both of these take an int for values.  
+`finishedObjectiveTags` [key]: Not sure on this one either, might have been for some scrapped achievements? There are three keys, `Objective_RescuedVillager`, `LovikaDecorActor`, and `cannot-attach-projectiles`. All of these take an int for values.  
   
 `items` [{}]: An array of objects, this is the player's inventory. The first three are your equipped gear and the next 3 are your artifacts. The format of items is detailed in another article.  
   
 `itemsFound` [str]: Pretty self-explanatory. An array of item names that tell what items the player has picked up at least once.  
   
+`legendaryStatus` (int): Not sure about this one, but my value is 0.  
+  
 `lobbychest_progress` {key (9)}: Each key denotes a lobby chest, each key also takes an object as its value. The objects' only key is `unlockedTimes` which takes an int for a value.  
+  
+`mapUIState` {}: This object give details about the current state of the level selection map including: the positon of the camera, selected difficulty, last selected mission, selected realm, and the selected threat level.  
   
