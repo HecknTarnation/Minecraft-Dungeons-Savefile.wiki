@@ -4,7 +4,7 @@ Editing gear is very simple. As always, make sure to make a backup of your save 
   
 The item object is made up of a few different tags. We are going to talk about weapons first, but we will get to armor.  
 A weapon has a `enchantments`, `equipmentSlot`, `netheriteEnchant` (optional), `power`, `rarity`, `type`, and `upgraded` tag.  
-The `enchantments` is an array of objects, 9 total, that specify the details of an enchantment. Each set of three corresponds to an enchantment slot (you can not have multiple active in the same slot). Each object has three tags: `id`, `investedPoints`, and level `level`. For more details, see the (Enchantments)[https://github.com/HecknTarnation/Minecraft-Dungeons-Savefile/wiki/Enchantment] page.  
+The `enchantments` is an array of objects, 9 total, that specify the details of an enchantment. Each set of three corresponds to an enchantment slot (you can not have multiple active in the same slot). Each object has three tags: `id`, `investedPoints`, and level `level`. For more details, see the [Enchantments](https://github.com/HecknTarnation/Minecraft-Dungeons-Savefile/wiki/Enchantment) page.  
   
 `equipmentSlot` specifies which slot the item belongs in. I don't know what effects putting, say, a bow in the melee slot ("MeleeGear") does so I don't recommend it.  
   
