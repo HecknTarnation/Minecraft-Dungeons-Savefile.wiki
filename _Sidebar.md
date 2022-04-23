@@ -1,13 +1,13 @@
-#Preparing the save and troubleshooting  
+# Preparing the save and troubleshooting  
 -[Decrypting](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Decrypting-the-save.)  
 -[Savefile Layout](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Savefile-Layout)    
   
-#Tutorials  
-##Editing Gear  
+# Tutorials  
+## Editing Gear  
 -[Weapon (Basic)](https://github.com/HecknTarnation/Minecraft-Dungeons-Savefile/wiki/Editing-Gear-(Basic-Weapon))  
 -[Editing Other Stats](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Editing-Other-Stats)  
   
-#Resources  
+# Resources  
 -[Gear IDs](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Gear-IDs)  
 -[Item/Gear Layout](https://github.com/HecknTarnation/Minecraft-Dungeons-Savefile/wiki/Item-Gear-layout)  
 -[Enchantments](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Enchantment)  
