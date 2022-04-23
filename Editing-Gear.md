@@ -6,11 +6,11 @@ Information regarding gear's layout is available [here](https://github.com/Heckn
 2. For this example, I will be upgrading this item (again).  
 [[]]  
   
-3. I am going to give it an insanely high power level, by modifying the `power` value.
-[[]]
-[[]]
-
-4. After I am done, I re-encrypt the save file, by following the guide on decrypting backward, and placing my savefile back into my character folder.
-
+3. I am going to give it an insanely high power level, by modifying the `power` value.  
+[[]]  
+[[]]  
+  
+4. After I am done, I re-encrypt the save file, by following the guide on decrypting backward, and placing my savefile back into my character folder.  
+  
 5. As you can see, my weapon is now insanely high. I am ready to solo Heart of Ender on Apoc+25 now :)  
-[[]]
+[[]]  
