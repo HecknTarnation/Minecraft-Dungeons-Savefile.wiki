@@ -12,6 +12,6 @@ Information regarding gear's layout is available [here](https://github.com/Heckn
   
 4. After I am done, I re-encrypt the save file, by following the guide on decrypting backward, and placing my savefile back into my character folder.  
   
-5. As you can see, my weapon is now insanely high. I am ready to solo Heart of Ender on Apoc+25 now :)  
+5. As you can see, my weapon is now insanely high. I am ready to solo Obsidian Pinnacle on Apoc+25 now :)  
 [[https://github.com/HecknTarnation/Minecraft-Dungeons-Savefile/blob/main/wikires/img/gearedit/GearEdit4.png]]  
 [[https://github.com/HecknTarnation/Minecraft-Dungeons-Savefile/blob/main/wikires/img/gearedit/GearEdit5.png]]  
