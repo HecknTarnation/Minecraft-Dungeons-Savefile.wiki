@@ -3,7 +3,7 @@
 -[Savefile Layout](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Savefile-Layout)    
   
 * Tutorials  
--Editing Gear  
+# Editing Gear  
  -[Weapon (Basic)](https://github.com/HecknTarnation/Minecraft-Dungeons-Savefile/wiki/Editing-Gear-(Basic-Weapon))  
 -[Editing Other Stats](https://github.com/CoolninjaGames/Minecraft-Dungeons-Savefile/wiki/Editing-Other-Stats)  
   
