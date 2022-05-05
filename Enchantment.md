@@ -3,7 +3,7 @@ The `level` tag is a number between 0-3.
 * 0 = unselected
 * 1-3 = selected, note that you can't have multiple enchantments of the same "slot" selected.
   
-`investedPoints` is <currently unknown, please help out if you can>.  
+`investedPoints` is the number of enchantment points you put into the enchantment. Common enchantments should be 9 at level 3. Powerful should be 12 at 3.  
   
 Enchantment IDs are trickier than gear IDs since the wiki doesn't give them to you.  
   
